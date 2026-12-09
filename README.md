@@ -22,11 +22,11 @@ I'm the first SRE at [DualEntry](https://github.com/dualentry), and before that 
 ## Writing
 
 <!-- posts start -->
+- [Benchmarking all six Google Nano Banana image models](https://serhiichuk.dev/blog/benchmarking-google-nano-banana-image-models/) — 8 Dec 2026
 - [Post-quantum TLS on GCP and AWS: the hop behind the load balancer](https://serhiichuk.dev/blog/post-quantum-tls-audit-gcp-aws/) — 3 Dec 2026
 - [Running AWS Emulator in Docker, on any arch, in CI](https://serhiichuk.dev/blog/aws-emulator-container-image/) — 11 Nov 2026
 - [Your llms.txt guide is out of date: what v2 changed](https://serhiichuk.dev/blog/llms-txt-v2-what-changed/) — 21 Aug 2026
 - [Building an Autonomous SRE Agent with Google ADK and the Antigravity SDK](https://serhiichuk.dev/blog/building-an-sre-agent-with-adk-and-antigravity/) — 9 Jul 2026
-- [Open Knowledge Format — portable digital map of your data as code](https://serhiichuk.dev/blog/open-knowledge-format-portable-digital-map-of-your-data-as-code/) — 15 Jun 2026
 <!-- posts end -->
 
 ## Elsewhere
