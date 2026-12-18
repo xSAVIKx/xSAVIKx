@@ -4,6 +4,28 @@
 **Repo:** published as public `xSAVIKx/xSAVIKx` (GitHub renders it on the profile page)
 **Status:** approved design, ready for implementation planning
 
+## Update, 2026-11-18
+
+This section replaces the parts of the design below that it names. Read it first.
+
+- **Employer and job title.** The role change is complete, so the old reason no longer
+  applies. The README now names the current role in one sentence of the positioning
+  paragraph. The headline stays a domain line: "Site reliability and cloud architecture."
+- **Selected work.** Yurii approved the "direction A" copy from a design round. It is no
+  longer draft copy. There are six items, in the same order as the profile pins:
+  okf-skills, aws-emulator-docker, cloud-cache-action, sre-agent,
+  cloudevents/sdk-python, AndroidScreencast.
+- **Accuracy rule.** A line in Selected work must not claim more than the repository
+  README claims. For example, sre-agent is a demo and workshop project.
+- **Old account.** Commits from 2017 to 2021 are under `yuri-sergiichuk`. They cannot move
+  to this account, because the company mailbox is gone. A line in "Elsewhere" links to it.
+- **Workflow.** Two additions keep the refresh alive and visible:
+  1. A keepalive step stops GitHub from disabling the schedule after 60 quiet days.
+  2. A failed run opens an issue with the label `refresh-failure`. The next good run
+     with the real feed closes it. A dispatch run with the `feed_url` input is a test
+     run: it does not commit and does not close the issue.
+- **Talks block.** It stays out of scope. Sessionize still lists no sessions.
+
 ## Goal
 
 A profile README that acts as a strong calling card: an honest, high-signal
